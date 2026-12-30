@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MaxInd.WOW281.wellDefined",
+    "MaxInd.WOW281.maximumError",
+    "MaxInd.WOW281.violationOrders"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
